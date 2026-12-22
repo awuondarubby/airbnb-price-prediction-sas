@@ -1,0 +1,8 @@
+# Do not commit raw listing data, model binaries, or local SAS artifacts.
+*.csv
+*.csv.gz
+*.sas7bdat
+*.bin
+*.log
+*.lst
+tree_score.sas
